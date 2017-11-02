@@ -10,7 +10,9 @@ Esto debe hacerse luego de que alguno haya hecho algun cambio y haya pusheado
 
     Metacello new
     baseline:'Cardiologos';
-    repository:'filetree:///Volumes/Macintosh HD/Users/paciSirena/repoPharo/uca-is-2017';
+    repository:'filetree:///_**Volumes/Macintosh HD/Users/paciSirena/repoPharo**_/uca-is-2017';
     load
+
+(** CAMBIAR LA RUTA DE ACUERDO A LA QUE TENGAS **)
 
 4)Seleccionar todo y darle Inspect
